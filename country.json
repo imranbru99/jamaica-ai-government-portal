@@ -1,0 +1,504 @@
+{
+  "name": "Jamaica",
+  "slug": "jamaica",
+  "iso2": "JM",
+  "accent": "#009B3A",
+  "capital": "Kingston",
+  "officialName": "Jamaica",
+  "tagline": "Kingston cabinet desks for the NHF, PATH, and TAJ",
+  "population": "≈2.8 million",
+  "departmentsOnline": 8,
+  "languages": [
+    "English",
+    "Jamaican Patois"
+  ],
+  "heroVariant": "split",
+  "valueProps": [
+    "National Health Fund and hospital questions written for the Ministry of Health and Wellness",
+    "PATH and National Insurance Scheme kept at Labour and Social Security",
+    "Parish routing for Kingston, Montego Bay, and Mandeville"
+  ],
+  "priorityServices": [
+    "health-wellness",
+    "education-skills-youth",
+    "finance-public-service",
+    "labour-social-security",
+    "national-security-peace",
+    "agriculture-fisheries-mining"
+  ],
+  "nationalFocus": "Pointing NHF cards, PATH payments, and Tax Administration Jamaica filings at the Kingston ministry that owns them.",
+  "geo": {
+    "levels": [
+      "County",
+      "Parish",
+      "Community"
+    ],
+    "regions": [
+      {
+        "name": "Surrey",
+        "districts": [
+          {
+            "name": "Kingston",
+            "areas": [
+              "Downtown",
+              "Tivoli",
+              "Rae Town"
+            ]
+          },
+          {
+            "name": "St. Andrew",
+            "areas": [
+              "Half Way Tree",
+              "Liguanea",
+              "Constant Spring"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Middlesex",
+        "districts": [
+          {
+            "name": "St. Catherine",
+            "areas": [
+              "Spanish Town",
+              "Portmore",
+              "Old Harbour"
+            ]
+          },
+          {
+            "name": "Manchester",
+            "areas": [
+              "Mandeville",
+              "Christiana",
+              "Porus"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Cornwall",
+        "districts": [
+          {
+            "name": "St. James",
+            "areas": [
+              "Montego Bay",
+              "Ironshore",
+              "Cambridge"
+            ]
+          },
+          {
+            "name": "Portland",
+            "areas": [
+              "Port Antonio",
+              "Buff Bay",
+              "Hope Bay"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary constitutional monarchy. The Governor-General appoints the Prime Minister, who must command the House of Representatives, and ministers sit in Cabinet.",
+  "executive": "Prime Minister Andrew Holness leads the Jamaica Labour Party cabinet after the 2025 general election. Governor-General Patrick Allen represents King Charles III. Fayval Williams is Minister of Finance and the Public Service and Christopher Tufton is Minister of Health and Wellness in the current cabinet table. Verified 2 December 2026.",
+  "repoDescription": "Jamaica citizen desk for the Holness Cabinet, the Ministry of Health and Wellness, the National Health Fund, PATH, and Tax Administration Jamaica.",
+  "sources": [
+    "https://opm.gov.jm/",
+    "https://jis.gov.jm/",
+    "https://en.wikipedia.org/wiki/Cabinet_of_Jamaica"
+  ],
+  "ministries": [
+    {
+      "slug": "health-wellness",
+      "name": "Ministry of Health and Wellness",
+      "icon": "Stethoscope",
+      "description": "The Ministry of Health and Wellness runs public hospitals and clinics and works with the National Health Fund on medicine support.",
+      "services": [
+        {
+          "name": "National Health Fund card",
+          "description": "Residents apply for an NHF card so listed conditions attract a medicine subsidy Residents of Jamaica file this with Ministry of Health and Wellness."
+        },
+        {
+          "name": "Public clinic appointment",
+          "description": "A patient books a visit at a health-centre clinic under the regional health authority Residents of Jamaica file this with Ministry of Health and Wellness."
+        },
+        {
+          "name": "Birth registration referral",
+          "description": "A hospital issues the birth notice the Registrar General later uses Residents of Jamaica file this with Ministry of Health and Wellness."
+        }
+      ],
+      "commonIssues": [
+        "In Jamaica, which counter accepts National Health Fund card when the applicant lives outside the main city",
+        "A Public clinic appointment file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Birth registration referral after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the National Health Fund card packet, matching the civil identity record.",
+        "Scan Public clinic appointment supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "National Health Fund card",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Residents apply for an NHF card so listed conditions attract a medicine subsidy Residents of Jamaica file this with Ministry of Health and Wellness."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the National Health Fund card form must match the identity document Jamaica already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge National Health Fund card at Ministry of Health and Wellness and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education-skills-youth",
+      "name": "Ministry of Education, Skills, Youth and Information",
+      "icon": "GraduationCap",
+      "description": "This ministry runs public schools, the Primary Exit Profile pathway, and skills training.",
+      "services": [
+        {
+          "name": "Public school place",
+          "description": "Parents seek a place in a public infant, primary, or secondary school Residents of Jamaica file this with Ministry of Education, Skills, Youth and Information."
+        },
+        {
+          "name": "PEP result query",
+          "description": "A family asks the examinations arm about a Primary Exit Profile result Residents of Jamaica file this with Ministry of Education, Skills, Youth and Information."
+        },
+        {
+          "name": "HEART trainee file",
+          "description": "A trainee opens a skills-training file under the education and skills portfolio Residents of Jamaica file this with Ministry of Education, Skills, Youth and Information."
+        }
+      ],
+      "commonIssues": [
+        "In Jamaica, which counter accepts Public school place when the applicant lives outside the main city",
+        "A PEP result query file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on HEART trainee file after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Public school place packet, matching the civil identity record.",
+        "Scan PEP result query supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Public school place",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Parents seek a place in a public infant, primary, or secondary school Residents of Jamaica file this with Ministry of Education, Skills, Youth and Information."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Public school place form must match the identity document Jamaica already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Public school place at Ministry of Education, Skills, Youth and Information and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance-public-service",
+      "name": "Ministry of Finance and the Public Service",
+      "icon": "Banknote",
+      "description": "Finance and the Public Service oversees Tax Administration Jamaica and the public payroll.",
+      "services": [
+        {
+          "name": "TRN application",
+          "description": "A person applies for a Taxpayer Registration Number Residents of Jamaica file this with Ministry of Finance and the Public Service."
+        },
+        {
+          "name": "GCT registration",
+          "description": "A business registers for General Consumption Tax Residents of Jamaica file this with Ministry of Finance and the Public Service."
+        },
+        {
+          "name": "Income filing with Tax Administration Jamaica",
+          "description": "A taxpayer files the annual income return with TAJ Residents of Jamaica file this with Ministry of Finance and the Public Service."
+        }
+      ],
+      "commonIssues": [
+        "In Jamaica, which counter accepts TRN application when the applicant lives outside the main city",
+        "A GCT registration file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Income filing with Tax Administration Jamaica after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the TRN application packet, matching the civil identity record.",
+        "Scan GCT registration supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "TRN application",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A person applies for a Taxpayer Registration Number Residents of Jamaica file this with Ministry of Finance and the Public Service."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the TRN application form must match the identity document Jamaica already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge TRN application at Ministry of Finance and the Public Service and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "labour-social-security",
+      "name": "Ministry of Labour and Social Security",
+      "icon": "HandHeart",
+      "description": "Labour and Social Security pays PATH, runs the National Insurance Scheme, and inspects workplaces.",
+      "services": [
+        {
+          "name": "PATH application",
+          "description": "A household applies for the Programme of Advancement Through Health and Education Residents of Jamaica file this with Ministry of Labour and Social Security."
+        },
+        {
+          "name": "NIS benefit claim",
+          "description": "A contributor claims a National Insurance Scheme benefit Residents of Jamaica file this with Ministry of Labour and Social Security."
+        },
+        {
+          "name": "Redundancy complaint",
+          "description": "A worker files a redundancy or pay complaint with the labour office Residents of Jamaica file this with Ministry of Labour and Social Security."
+        }
+      ],
+      "commonIssues": [
+        "In Jamaica, which counter accepts PATH application when the applicant lives outside the main city",
+        "A NIS benefit claim file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Redundancy complaint after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the PATH application packet, matching the civil identity record.",
+        "Scan NIS benefit claim supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "PATH application",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A household applies for the Programme of Advancement Through Health and Education Residents of Jamaica file this with Ministry of Labour and Social Security."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the PATH application form must match the identity document Jamaica already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge PATH application at Ministry of Labour and Social Security and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "national-security-peace",
+      "name": "Ministry of National Security and Peace",
+      "icon": "Shield",
+      "description": "National Security and Peace sets policy for the Jamaica Constabulary Force and the police records residents request.",
+      "services": [
+        {
+          "name": "Police record request",
+          "description": "An applicant requests a police record from the Constabulary Residents of Jamaica file this with Ministry of National Security and Peace."
+        },
+        {
+          "name": "Firearm licence status",
+          "description": "A holder asks the Firearm Licensing Authority about a licence status Residents of Jamaica file this with Ministry of National Security and Peace."
+        },
+        {
+          "name": "Station report number",
+          "description": "A resident asks how to obtain the station diary number for an incident Residents of Jamaica file this with Ministry of National Security and Peace."
+        }
+      ],
+      "commonIssues": [
+        "In Jamaica, which counter accepts Police record request when the applicant lives outside the main city",
+        "A Firearm licence status file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Station report number after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Police record request packet, matching the civil identity record.",
+        "Scan Firearm licence status supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Police record request",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "An applicant requests a police record from the Constabulary Residents of Jamaica file this with Ministry of National Security and Peace."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Police record request form must match the identity document Jamaica already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Police record request at Ministry of National Security and Peace and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture-fisheries-mining",
+      "name": "Ministry of Agriculture, Fisheries and Mining",
+      "icon": "Fish",
+      "description": "This ministry registers farmers and fishers and licenses aspects of mining Residents of Jamaica use Ministry of Agriculture, Fisheries and Mining for this work.",
+      "services": [
+        {
+          "name": "RADA farmer registration",
+          "description": "A farmer registers with the Rural Agricultural Development Authority Residents of Jamaica file this with Ministry of Agriculture, Fisheries and Mining."
+        },
+        {
+          "name": "Fisher ID",
+          "description": "A fisher applies for the identification used at landing sites Residents of Jamaica file this with Ministry of Agriculture, Fisheries and Mining."
+        },
+        {
+          "name": "Mining quarry permit query",
+          "description": "An operator asks which quarry permit the mines desk requires Residents of Jamaica file this with Ministry of Agriculture, Fisheries and Mining."
+        }
+      ],
+      "commonIssues": [
+        "In Jamaica, which counter accepts RADA farmer registration when the applicant lives outside the main city",
+        "A Fisher ID file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Mining quarry permit query after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the RADA farmer registration packet, matching the civil identity record.",
+        "Scan Fisher ID supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "RADA farmer registration",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A farmer registers with the Rural Agricultural Development Authority Residents of Jamaica file this with Ministry of Agriculture, Fisheries and Mining."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the RADA farmer registration form must match the identity document Jamaica already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge RADA farmer registration at Ministry of Agriculture, Fisheries and Mining and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "local-government",
+      "name": "Ministry of Local Government and Community Development",
+      "icon": "Landmark",
+      "description": "Local Government supervises the parish municipal corporations that issue local permits and collect property tax with the finance side.",
+      "services": [
+        {
+          "name": "Municipal corporation permit",
+          "description": "An owner applies to the parish municipal corporation for a local permit Residents of Jamaica file this with Ministry of Local Government and Community Development."
+        },
+        {
+          "name": "Property tax query",
+          "description": "A household asks which office shows the property-tax balance Residents of Jamaica file this with Ministry of Local Government and Community Development."
+        },
+        {
+          "name": "Poor relief intake",
+          "description": "A person asks the poor-relief department of the municipal corporation about assistance Residents of Jamaica file this with Ministry of Local Government and Community Development."
+        }
+      ],
+      "commonIssues": [
+        "In Jamaica, which counter accepts Municipal corporation permit when the applicant lives outside the main city",
+        "A Property tax query file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Poor relief intake after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Municipal corporation permit packet, matching the civil identity record.",
+        "Scan Property tax query supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Municipal corporation permit",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "An owner applies to the parish municipal corporation for a local permit Residents of Jamaica file this with Ministry of Local Government and Community Development."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Municipal corporation permit form must match the identity document Jamaica already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Municipal corporation permit at Ministry of Local Government and Community Development and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "energy-telecom-transport",
+      "name": "Ministry of Energy, Telecommunications and Transport",
+      "icon": "Zap",
+      "description": "This ministry covers the power sector, telecom licences, and the Island Traffic Authority.",
+      "services": [
+        {
+          "name": "Island Traffic Authority licence",
+          "description": "Drivers renew a licence through the Island Traffic Authority Residents of Jamaica file this with Ministry of Energy, Telecommunications and Transport."
+        },
+        {
+          "name": "Vehicle fitness",
+          "description": "Owners book a fitness inspection before licensing a vehicle Residents of Jamaica file this with Ministry of Energy, Telecommunications and Transport."
+        },
+        {
+          "name": "Power bill complaint",
+          "description": "A customer asks which utility regulator step follows a disputed light bill Residents of Jamaica file this with Ministry of Energy, Telecommunications and Transport."
+        }
+      ],
+      "commonIssues": [
+        "In Jamaica, which counter accepts Island Traffic Authority licence when the applicant lives outside the main city",
+        "A Vehicle fitness file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Power bill complaint after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Island Traffic Authority licence packet, matching the civil identity record.",
+        "Scan Vehicle fitness supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Island Traffic Authority licence",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Drivers renew a licence through the Island Traffic Authority Residents of Jamaica file this with Ministry of Energy, Telecommunications and Transport."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Island Traffic Authority licence form must match the identity document Jamaica already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Island Traffic Authority licence at Ministry of Energy, Telecommunications and Transport and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
